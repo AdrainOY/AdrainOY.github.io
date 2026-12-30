@@ -27,7 +27,7 @@ redirect_from:
       <p>
         My research focuses on generative models, with an emphasis on theoretical understanding,
         generalization, and efficient, controllable generation. I also work on distributed training
-        and AI deployment, and explore on-chain execution infrastructure and prediction markets.
+        and AI deployment. My other interests include blockchain infrastructure and quantitative trading.
       </p>
       <nav class="home-links" aria-label="Contact and profiles">
         <a href="mailto:zhiyuanouyang@sii.edu.cn">Email</a>
@@ -48,7 +48,7 @@ redirect_from:
     <ul class="home-news">
       <li>
         <time datetime="2026-06">Jun 2026</time>
-        <span>Open-sourced <a href="https://github.com/AdrainOY/MimicPolymarket">MimicPolymarket</a>, an on-chain execution router for Polymarket.</span>
+        <span>Open-sourced an on-chain order router for quantitative trading.</span>
       </li>
       <li>
         <time datetime="2026-05">May 2026</time>
@@ -98,9 +98,9 @@ redirect_from:
     <div class="home-section__content">
       <div class="home-entry">
         <div class="home-entry__main">
-          <a class="home-entry__title" href="https://github.com/AdrainOY/MimicPolymarket">MimicPolymarket</a>
+          <h3 class="home-entry__title">Blockchain and Quantitative Trading</h3>
           <p class="home-entry__meta">Independent open-source project</p>
-          <p>Execution router with multi-wallet routing, risk control, order aggregation, and MongoDB-backed state persistence.</p>
+          <p>Built a trading engine that converts market signals into target positions. It aggregates orders, applies risk limits, and routes trades across multiple wallets.</p>
         </div>
         <div class="home-entry__side">2026–Present</div>
       </div>
@@ -121,9 +121,9 @@ redirect_from:
       <div><dt>Programming</dt><dd>Python, TypeScript, Rust, C++</dd></div>
       <div><dt>Deep learning</dt><dd>PyTorch, JAX, Diffusers, TensorBoard</dd></div>
       <div><dt>Distributed training</dt><dd>Slurm, DDP, scheduling and performance tuning</dd></div>
-      <div><dt>Web3 infrastructure</dt><dd>Ethers.js, Viem, Polymarket CLOB SDK, Account Abstraction, MongoDB, Docker</dd></div>
+      <div><dt>Blockchain &amp; backend</dt><dd>Ethers.js, Viem, account abstraction, MongoDB, Docker</dd></div>
     </dl>
   </section>
 
-  <p class="home-updated">Last updated <time datetime="2026-06">June 2026</time></p>
+  <p class="home-updated">Last updated <time datetime="2026-12">December 2026</time></p>
 </div>
